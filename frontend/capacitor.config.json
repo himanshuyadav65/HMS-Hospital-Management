@@ -1,0 +1,5 @@
+{
+  "appId": "com.hms.app",
+  "appName": "HMS Portal",
+  "webDir": "dist"
+}
